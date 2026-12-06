@@ -491,6 +491,11 @@
       .project-touch-label { display: none; }
     }
 
+      .skills-list { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 16px 48px; margin: 0; }
+    .skills-list div { display: contents; }
+    .skills-list dt { font-weight: 600; font-size: 17px; line-height: 1.6; }
+    .skills-list dd { margin: 0; color: #4f5660; font-size: 17px; line-height: 1.6; }
+    @media (max-width: 600px) { .skills-list { grid-template-columns: minmax(0,1fr); gap: 4px; } .skills-list dd { margin-bottom: 14px; } }
   </style>
 </head>
 <body id="top">
@@ -506,6 +511,7 @@
         <a href="#about-section">About</a>
         <a href="#projects-section">Research</a>
         <a href="#conference-section">Publications</a>
+        <a href="#skills-section">Skills</a>
         <a href="#experience-section">Experience</a>
         <a href="#competition-section">Awards</a>
         <a href="#certificates-section">Certificates</a>
@@ -571,7 +577,6 @@
             <div><dt>LABORATORY</dt><dd><a class="inline-link" href="https://sites.google.com/view/aimlab-hbnu" target="_blank" rel="noopener noreferrer">AIM Lab. <span aria-hidden="true">↗</span></a><small>Artificial Intelligence &amp; Media Laboratory</small></dd></div>
           </dl>
           <div class="focus-block"><h3 class="subheading">RESEARCH INTERESTS</h3><ul class="interests"><li>Computer Vision</li><li>Image Generation</li><li>Image Translation</li><li>Open-Vocabulary Object Detection/Segmentation</li><li>Camouflage Object Detection</li></ul></div>
-          <div class="focus-block" id="skills-section"><h3 class="subheading">TECH STACK</h3><p class="stack" aria-label="사용 기술">Python · NumPy · pandas · scikit-learn · PyTorch</p></div>
         </div>
       </div>
     </section>
@@ -749,9 +754,25 @@
       </div>
     </section>
 
+    <section class="section" id="skills-section" aria-labelledby="skills-title">
+      <div class="container section-grid">
+        <div class="section-heading"><div class="section-label"><span class="section-number">04</span>Technical Skills</div><h2 id="skills-title">Technical<br> skills.</h2><p>연구와 개발에<br> 사용하는 기술입니다.</p></div>
+        <div class="section-content">
+          <dl class="skills-list" aria-label="기술 역량">
+            <div><dt>Programming</dt><dd>Python, C, C++, Java</dd></div>
+            <div><dt>Frameworks</dt><dd>PyTorch, Torchvision</dd></div>
+            <div><dt>Libraries</dt><dd>OpenCV, NumPy, Pandas, Scikit-learn, Matplotlib</dd></div>
+            <div><dt>Tools &amp; Platforms</dt><dd>Linux, Jupyter Notebook, Google Colab</dd></div>
+            <div><dt>Research Areas</dt><dd>Computer Vision, Object Detection, Zero-Shot Learning, Camouflaged Object Detection, Multispectral Imaging, Vision Language Model</dd></div>
+            <div><dt>Languages</dt><dd>Korean (Native), English (Basic)</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="experience-section" aria-labelledby="experience-title">
       <div class="container section-grid">
-        <div class="section-heading"><div class="section-label"><span class="section-number">04</span>Work Experience</div><h2 id="experience-title">Learning<br> by doing.</h2><p>연구실과 현장에서<br> 쌓아온 경험입니다.</p></div>
+        <div class="section-heading"><div class="section-label"><span class="section-number">05</span>Work Experience</div><h2 id="experience-title">Learning<br> by doing.</h2><p>연구실과 현장에서<br> 쌓아온 경험입니다.</p></div>
         <div class="section-content"><div class="experience-list"><article class="experience-row" data-source-section="Work Experience">
       <div class="experience-meta"><span class="record-type">Teaching Assistant</span><p class="date">Sep 01, 2026 ~ Dec, 2026</p></div>
       <h3>컴퓨터비전 수업 조교</h3>
@@ -788,7 +809,7 @@
 
     <section class="section" id="competition-section" aria-labelledby="competition-title">
       <div class="container section-grid">
-        <div class="section-heading"><div class="section-label"><span class="section-number">05</span>Competition</div><h2 id="competition-title">Challenges<br> &amp; milestones.</h2><p>다양한 데이터와 문제를 마주하며<br> 도전해 온 기록입니다.</p></div>
+        <div class="section-heading"><div class="section-label"><span class="section-number">06</span>Competition</div><h2 id="competition-title">Challenges<br> &amp; milestones.</h2><p>다양한 데이터와 문제를 마주하며<br> 도전해 온 기록입니다.</p></div>
         <div class="section-content"><div class="competition-list"><article class="linked-block competition-row" data-source-section="Competition">
       <div class="competition-copy"><span class="record-type">Competition</span><h3><a class="title-link block-link" href="https://www.codabench.org/competitions/18335/" target="_blank" rel="noopener noreferrer">ACCV ’26 PVI workshop - Instance 3D Capture Challenge <span aria-hidden="true">↗</span></a></h3><p class="date">Oct 21, 2026 ~ Dec 06, 2026</p></div>
       <div class="rank"><span>RANK</span><strong>2nd</strong></div>
@@ -819,7 +840,7 @@
 
     <section class="section" id="certificates-section" aria-labelledby="certificates-title">
       <div class="container section-grid">
-        <div class="section-heading"><div class="section-label"><span class="section-number">06</span>Certificate</div><h2 id="certificates-title">Always<br> learning.</h2><p>머신러닝의 기초부터<br> 딥러닝의 다양한 방법론까지.</p></div>
+        <div class="section-heading"><div class="section-label"><span class="section-number">07</span>Certificate</div><h2 id="certificates-title">Always<br> learning.</h2><p>머신러닝의 기초부터<br> 딥러닝의 다양한 방법론까지.</p></div>
         <div class="section-content"><div class="certificate-grid"><article class="linked-block certificate" data-source-section="Certificate">
       <div class="certificate-top"><span class="record-type">CERTIFICATE</span><span aria-hidden="true" class="certificate-icon">↗</span></div>
       <h3><a class="title-link block-link" href="https://github.com/user-attachments/assets/349a0bfc-493f-4992-9501-a48539a42a8a" target="_blank" rel="noopener noreferrer" aria-label="Structuring Machine Learning Projects 수료증 (새 창)">Structuring Machine Learning Projects</a></h3>
@@ -858,7 +879,7 @@
 
     <section class="contact-section" id="contact-section" aria-labelledby="contact-title">
       <div class="container">
-        <div class="contact-top"><div class="section-label"><span class="section-number">07</span>Contact</div><p>연구에 관한 이야기와 새로운 연결을 기다립니다.</p></div>
+        <div class="contact-top"><div class="section-label"><span class="section-number">08</span>Contact</div><p>연구에 관한 이야기와 새로운 연결을 기다립니다.</p></div>
         <h2 id="contact-title">Let’s connect.</h2>
         <a class="contact-email" href="mailto:bakvi12@gmail.com">bakvi12@gmail.com <span aria-hidden="true">↗</span></a>
         <div class="contact-links"><a href="https://github.com/sosehfdl" rel="noopener noreferrer" target="_blank">GitHub / sosehfdl <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/woojin-park-386b1043b/" rel="noopener noreferrer" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=1j0eCvEAAAAJ&amp;hl=ko&amp;authuser=1" rel="noopener noreferrer" target="_blank">Scholar <span aria-hidden="true">↗</span></a></div>
